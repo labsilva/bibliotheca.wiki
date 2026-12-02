@@ -10,3 +10,10 @@
 | [Build images](https://github.com/labsilva/bibliotheca/blob/development/docs/deployment.md#build-and-lifecycle) | Build and publish multi-platform Docker images | PowerShell and Docker Buildx |
 
 The [tool authoring guide](https://github.com/labsilva/bibliotheca/blob/feature/tool-standards/tools/README.md#authoring-tools) is available on the tool standards branch.
+
+## Keeping these guides current
+
+When a tool update changes installation, usage or behaviour, update its
+repository guide and this wiki's corresponding page. Publish wiki changes when
+the documented version is available and verify examples and download links.
+Update this index when the list of tools or a tool's purpose or requirements change.
