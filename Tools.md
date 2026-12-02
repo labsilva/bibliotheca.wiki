@@ -1,0 +1,12 @@
+# Tools
+
+| Tool | Purpose | Requirements |
+| --- | --- | --- |
+| [Setup](Setup) | Configure a new integrated Docker deployment | Node.js and OpenSSL, or the published image |
+| [Install extractor](Install-Extractor) | Install or update one extractor | Node.js 22+ or Docker |
+| [Create OIDC certificates](Create-OIDC-Certificates) | Generate signing and encryption certificates | Shell, OpenSSL and GNU coreutils |
+| [Check extractors](Check-Extractors) | Diagnose individual extractor operations | Backend runtime and configured extractors |
+| [Restore database](https://github.com/labsilva/bibliotheca/blob/development/tools/restore-database/README.md) | Restore a completed SQLite snapshot | Bash and Docker Compose |
+| [Build images](https://github.com/labsilva/bibliotheca/blob/development/docs/deployment.md#build-and-lifecycle) | Build and publish multi-platform Docker images | PowerShell and Docker Buildx |
+
+The [tool authoring guide](https://github.com/labsilva/bibliotheca/blob/feature/tool-standards/tools/README.md#authoring-tools) is available on the tool standards branch.
